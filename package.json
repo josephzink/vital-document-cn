@@ -1,0 +1,21 @@
+{
+  "name": "vital-manual-cn",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/inline.js",
+    "preview": "vite preview",
+    "test": "npm run build && node scripts/check.js"
+  },
+  "dependencies": {
+    "lucide-react": "1.70.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.2.1",
+    "tailwindcss": "4.2.1",
+    "vite": "8.0.13"
+  }
+}
